@@ -1,0 +1,711 @@
+{
+  "day": "2026-12-14",
+  "file": "data/trades/2026-12-14.ndjson",
+  "coverage": {
+    "first": "2026-12-14T06:31:00.678Z",
+    "last": "2026-12-14T06:32:34.243Z",
+    "hours": 0.03
+  },
+  "trades": 1563,
+  "duplicatesSkipped": 0,
+  "tradeIds": {
+    "min": 43051269920,
+    "max": 43051271482,
+    "span": 1563,
+    "missing": 0,
+    "firstGaps": []
+  },
+  "types": {
+    "trade": 1562,
+    "liquidation": 1
+  },
+  "volumeUsd": 1106780.25,
+  "perpAccounts": 670,
+  "markets": 77,
+  "topMarkets": [
+    {
+      "symbol": "BTC",
+      "trades": 441,
+      "usd": 613452.39
+    },
+    {
+      "symbol": "ETH",
+      "trades": 207,
+      "usd": 341745.53
+    },
+    {
+      "symbol": "AMZN",
+      "trades": 36,
+      "usd": 18795.01
+    },
+    {
+      "symbol": "GOOGL",
+      "trades": 26,
+      "usd": 15370.72
+    },
+    {
+      "symbol": "US100",
+      "trades": 58,
+      "usd": 12997.55
+    },
+    {
+      "symbol": "SOL",
+      "trades": 62,
+      "usd": 11257.69
+    },
+    {
+      "symbol": "HYPE",
+      "trades": 102,
+      "usd": 11047.71
+    },
+    {
+      "symbol": "ZEC",
+      "trades": 30,
+      "usd": 8994.89
+    },
+    {
+      "symbol": "BRENTOIL",
+      "trades": 11,
+      "usd": 8422.69
+    },
+    {
+      "symbol": "AAPL",
+      "trades": 24,
+      "usd": 6220.7
+    },
+    {
+      "symbol": "SPY",
+      "trades": 39,
+      "usd": 5684.73
+    },
+    {
+      "symbol": "SUI",
+      "trades": 14,
+      "usd": 4831.16
+    },
+    {
+      "symbol": "SNDK",
+      "trades": 39,
+      "usd": 4435.44
+    },
+    {
+      "symbol": "XAU",
+      "trades": 40,
+      "usd": 4187.8
+    },
+    {
+      "symbol": "TSLA",
+      "trades": 13,
+      "usd": 3611.43
+    }
+  ],
+  "leaderboard": {
+    "note": "realized PnL from position fields on each fill, fees excluded; one UTC day only",
+    "topPnl": [
+      {
+        "account": 281474976626665,
+        "fills": 12,
+        "takerShare": 1,
+        "volumeUsd": 6007.31,
+        "realizedPnlUsd": 1506.41,
+        "markets": 1
+      },
+      {
+        "account": 721222,
+        "fills": 5,
+        "takerShare": 1,
+        "volumeUsd": 2009.39,
+        "realizedPnlUsd": 715.11,
+        "markets": 2
+      },
+      {
+        "account": 281474976493957,
+        "fills": 8,
+        "takerShare": 1,
+        "volumeUsd": 7169.71,
+        "realizedPnlUsd": 95.52,
+        "markets": 1
+      },
+      {
+        "account": 702389,
+        "fills": 60,
+        "takerShare": 0.03,
+        "volumeUsd": 47841.21,
+        "realizedPnlUsd": 68.74,
+        "markets": 8
+      },
+      {
+        "account": 725368,
+        "fills": 3,
+        "takerShare": 1,
+        "volumeUsd": 197.88,
+        "realizedPnlUsd": 59.06,
+        "markets": 1
+      },
+      {
+        "account": 776333,
+        "fills": 6,
+        "takerShare": 1,
+        "volumeUsd": 15413.62,
+        "realizedPnlUsd": 32.02,
+        "markets": 2
+      },
+      {
+        "account": 281474976390925,
+        "fills": 8,
+        "takerShare": 0,
+        "volumeUsd": 3028.7,
+        "realizedPnlUsd": 26.86,
+        "markets": 1
+      },
+      {
+        "account": 774914,
+        "fills": 24,
+        "takerShare": 0.63,
+        "volumeUsd": 65607.32,
+        "realizedPnlUsd": 26.73,
+        "markets": 1
+      },
+      {
+        "account": 777592,
+        "fills": 26,
+        "takerShare": 1,
+        "volumeUsd": 98901.01,
+        "realizedPnlUsd": 19.72,
+        "markets": 1
+      },
+      {
+        "account": 774919,
+        "fills": 14,
+        "takerShare": 1,
+        "volumeUsd": 47506.36,
+        "realizedPnlUsd": 18.56,
+        "markets": 1
+      },
+      {
+        "account": 762813,
+        "fills": 9,
+        "takerShare": 0.22,
+        "volumeUsd": 26667.56,
+        "realizedPnlUsd": 15.33,
+        "markets": 1
+      },
+      {
+        "account": 281474976633453,
+        "fills": 4,
+        "takerShare": 1,
+        "volumeUsd": 3022.25,
+        "realizedPnlUsd": 12.76,
+        "markets": 2
+      },
+      {
+        "account": 758489,
+        "fills": 33,
+        "takerShare": 0.64,
+        "volumeUsd": 7271.22,
+        "realizedPnlUsd": 11.63,
+        "markets": 5
+      },
+      {
+        "account": 281474976618239,
+        "fills": 4,
+        "takerShare": 0,
+        "volumeUsd": 6129.6,
+        "realizedPnlUsd": 10.82,
+        "markets": 1
+      },
+      {
+        "account": 68785,
+        "fills": 9,
+        "takerShare": 0.56,
+        "volumeUsd": 1146.73,
+        "realizedPnlUsd": 9.61,
+        "markets": 4
+      },
+      {
+        "account": 513030,
+        "fills": 71,
+        "takerShare": 0,
+        "volumeUsd": 57338.21,
+        "realizedPnlUsd": 8.71,
+        "markets": 5
+      },
+      {
+        "account": 313004,
+        "fills": 19,
+        "takerShare": 1,
+        "volumeUsd": 13635.04,
+        "realizedPnlUsd": 8.02,
+        "markets": 1
+      },
+      {
+        "account": 724737,
+        "fills": 1,
+        "takerShare": 0,
+        "volumeUsd": 4752.21,
+        "realizedPnlUsd": 7.86,
+        "markets": 1
+      },
+      {
+        "account": 771608,
+        "fills": 1,
+        "takerShare": 0,
+        "volumeUsd": 5527.67,
+        "realizedPnlUsd": 7.16,
+        "markets": 1
+      },
+      {
+        "account": 134436,
+        "fills": 5,
+        "takerShare": 0,
+        "volumeUsd": 767.93,
+        "realizedPnlUsd": 6.88,
+        "markets": 1
+      },
+      {
+        "account": 317068,
+        "fills": 7,
+        "takerShare": 0,
+        "volumeUsd": 7139,
+        "realizedPnlUsd": 6.87,
+        "markets": 2
+      },
+      {
+        "account": 737089,
+        "fills": 5,
+        "takerShare": 1,
+        "volumeUsd": 9784.95,
+        "realizedPnlUsd": 5.48,
+        "markets": 1
+      },
+      {
+        "account": 281474976410645,
+        "fills": 3,
+        "takerShare": 1,
+        "volumeUsd": 492.59,
+        "realizedPnlUsd": 5.25,
+        "markets": 1
+      },
+      {
+        "account": 742380,
+        "fills": 6,
+        "takerShare": 1,
+        "volumeUsd": 17814.61,
+        "realizedPnlUsd": 5.25,
+        "markets": 1
+      },
+      {
+        "account": 30018,
+        "fills": 6,
+        "takerShare": 0,
+        "volumeUsd": 384.25,
+        "realizedPnlUsd": 5.17,
+        "markets": 1
+      }
+    ],
+    "worstPnl": [
+      {
+        "account": 295221,
+        "fills": 21,
+        "takerShare": 1,
+        "volumeUsd": 44569.36,
+        "realizedPnlUsd": -366.32,
+        "markets": 1
+      },
+      {
+        "account": 280056,
+        "fills": 84,
+        "takerShare": 1,
+        "volumeUsd": 123553.7,
+        "realizedPnlUsd": -170.9,
+        "markets": 1
+      },
+      {
+        "account": 717321,
+        "fills": 5,
+        "takerShare": 1,
+        "volumeUsd": 14859.89,
+        "realizedPnlUsd": -110.34,
+        "markets": 1
+      },
+      {
+        "account": 771573,
+        "fills": 6,
+        "takerShare": 1,
+        "volumeUsd": 35003.25,
+        "realizedPnlUsd": -102.08,
+        "markets": 1
+      },
+      {
+        "account": 768865,
+        "fills": 21,
+        "takerShare": 0.1,
+        "volumeUsd": 46561.12,
+        "realizedPnlUsd": -71.1,
+        "markets": 5
+      },
+      {
+        "account": 363838,
+        "fills": 2,
+        "takerShare": 0,
+        "volumeUsd": 747.61,
+        "realizedPnlUsd": -67.18,
+        "markets": 1
+      },
+      {
+        "account": 702384,
+        "fills": 148,
+        "takerShare": 0.01,
+        "volumeUsd": 169741.59,
+        "realizedPnlUsd": -54.54,
+        "markets": 9
+      },
+      {
+        "account": 11927,
+        "fills": 8,
+        "takerShare": 0.13,
+        "volumeUsd": 5858.11,
+        "realizedPnlUsd": -52.31,
+        "markets": 5
+      },
+      {
+        "account": 717261,
+        "fills": 3,
+        "takerShare": 1,
+        "volumeUsd": 12788.09,
+        "realizedPnlUsd": -37.07,
+        "markets": 1
+      },
+      {
+        "account": 774452,
+        "fills": 13,
+        "takerShare": 1,
+        "volumeUsd": 27788.78,
+        "realizedPnlUsd": -24.07,
+        "markets": 2
+      },
+      {
+        "account": 755690,
+        "fills": 17,
+        "takerShare": 1,
+        "volumeUsd": 10670.76,
+        "realizedPnlUsd": -23.5,
+        "markets": 2
+      },
+      {
+        "account": 719968,
+        "fills": 2,
+        "takerShare": 1,
+        "volumeUsd": 7127.76,
+        "realizedPnlUsd": -23.47,
+        "markets": 1
+      },
+      {
+        "account": 717785,
+        "fills": 1,
+        "takerShare": 1,
+        "volumeUsd": 9502.8,
+        "realizedPnlUsd": -20.83,
+        "markets": 1
+      },
+      {
+        "account": 281474976644047,
+        "fills": 5,
+        "takerShare": 0,
+        "volumeUsd": 4548.9,
+        "realizedPnlUsd": -18.38,
+        "markets": 2
+      },
+      {
+        "account": 90364,
+        "fills": 14,
+        "takerShare": 0.79,
+        "volumeUsd": 6828.01,
+        "realizedPnlUsd": -12.68,
+        "markets": 4
+      },
+      {
+        "account": 770935,
+        "fills": 1,
+        "takerShare": 1,
+        "volumeUsd": 11135.26,
+        "realizedPnlUsd": -11.92,
+        "markets": 1
+      },
+      {
+        "account": 768864,
+        "fills": 38,
+        "takerShare": 0,
+        "volumeUsd": 7067.24,
+        "realizedPnlUsd": -10.31,
+        "markets": 5
+      },
+      {
+        "account": 281474976644067,
+        "fills": 6,
+        "takerShare": 1,
+        "volumeUsd": 429.47,
+        "realizedPnlUsd": -10.05,
+        "markets": 1
+      },
+      {
+        "account": 764398,
+        "fills": 1,
+        "takerShare": 1,
+        "volumeUsd": 199.87,
+        "realizedPnlUsd": -7.28,
+        "markets": 1
+      },
+      {
+        "account": 281474976493956,
+        "fills": 2,
+        "takerShare": 1,
+        "volumeUsd": 499.94,
+        "realizedPnlUsd": -7.15,
+        "markets": 1
+      },
+      {
+        "account": 397711,
+        "fills": 4,
+        "takerShare": 1,
+        "volumeUsd": 148.13,
+        "realizedPnlUsd": -7.05,
+        "markets": 2
+      },
+      {
+        "account": 774772,
+        "fills": 20,
+        "takerShare": 1,
+        "volumeUsd": 76326.91,
+        "realizedPnlUsd": -6.52,
+        "markets": 1
+      },
+      {
+        "account": 281474976692249,
+        "fills": 1,
+        "takerShare": 0,
+        "volumeUsd": 967.41,
+        "realizedPnlUsd": -6.48,
+        "markets": 1
+      },
+      {
+        "account": 281474976511094,
+        "fills": 17,
+        "takerShare": 0,
+        "volumeUsd": 19772.62,
+        "realizedPnlUsd": -6.37,
+        "markets": 1
+      },
+      {
+        "account": 718842,
+        "fills": 3,
+        "takerShare": 1,
+        "volumeUsd": 1482.85,
+        "realizedPnlUsd": -6.3,
+        "markets": 1
+      }
+    ],
+    "topVolume": [
+      {
+        "account": 702384,
+        "fills": 148,
+        "takerShare": 0.01,
+        "volumeUsd": 169741.59,
+        "realizedPnlUsd": -54.54,
+        "markets": 9
+      },
+      {
+        "account": 281474976710654,
+        "fills": 85,
+        "takerShare": 0,
+        "volumeUsd": 139342.46,
+        "realizedPnlUsd": -1.9,
+        "markets": 23
+      },
+      {
+        "account": 281474976416031,
+        "fills": 27,
+        "takerShare": 0,
+        "volumeUsd": 127748.49,
+        "realizedPnlUsd": 0,
+        "markets": 1
+      },
+      {
+        "account": 280056,
+        "fills": 84,
+        "takerShare": 1,
+        "volumeUsd": 123553.7,
+        "realizedPnlUsd": -170.9,
+        "markets": 1
+      },
+      {
+        "account": 777592,
+        "fills": 26,
+        "takerShare": 1,
+        "volumeUsd": 98901.01,
+        "realizedPnlUsd": 19.72,
+        "markets": 1
+      },
+      {
+        "account": 774772,
+        "fills": 20,
+        "takerShare": 1,
+        "volumeUsd": 76326.91,
+        "realizedPnlUsd": -6.52,
+        "markets": 1
+      },
+      {
+        "account": 774914,
+        "fills": 24,
+        "takerShare": 0.63,
+        "volumeUsd": 65607.32,
+        "realizedPnlUsd": 26.73,
+        "markets": 1
+      },
+      {
+        "account": 513030,
+        "fills": 71,
+        "takerShare": 0,
+        "volumeUsd": 57338.21,
+        "realizedPnlUsd": 8.71,
+        "markets": 5
+      },
+      {
+        "account": 702389,
+        "fills": 60,
+        "takerShare": 0.03,
+        "volumeUsd": 47841.21,
+        "realizedPnlUsd": 68.74,
+        "markets": 8
+      },
+      {
+        "account": 774919,
+        "fills": 14,
+        "takerShare": 1,
+        "volumeUsd": 47506.36,
+        "realizedPnlUsd": 18.56,
+        "markets": 1
+      },
+      {
+        "account": 768865,
+        "fills": 21,
+        "takerShare": 0.1,
+        "volumeUsd": 46561.12,
+        "realizedPnlUsd": -71.1,
+        "markets": 5
+      },
+      {
+        "account": 295221,
+        "fills": 21,
+        "takerShare": 1,
+        "volumeUsd": 44569.36,
+        "realizedPnlUsd": -366.32,
+        "markets": 1
+      },
+      {
+        "account": 293360,
+        "fills": 6,
+        "takerShare": 1,
+        "volumeUsd": 43628.29,
+        "realizedPnlUsd": 0.95,
+        "markets": 1
+      },
+      {
+        "account": 771573,
+        "fills": 6,
+        "takerShare": 1,
+        "volumeUsd": 35003.25,
+        "realizedPnlUsd": -102.08,
+        "markets": 1
+      },
+      {
+        "account": 366058,
+        "fills": 32,
+        "takerShare": 0.25,
+        "volumeUsd": 31401.3,
+        "realizedPnlUsd": 0.47,
+        "markets": 5
+      },
+      {
+        "account": 774452,
+        "fills": 13,
+        "takerShare": 1,
+        "volumeUsd": 27788.78,
+        "realizedPnlUsd": -24.07,
+        "markets": 2
+      },
+      {
+        "account": 766943,
+        "fills": 2,
+        "takerShare": 1,
+        "volumeUsd": 27690.16,
+        "realizedPnlUsd": 0,
+        "markets": 1
+      },
+      {
+        "account": 762813,
+        "fills": 9,
+        "takerShare": 0.22,
+        "volumeUsd": 26667.56,
+        "realizedPnlUsd": 15.33,
+        "markets": 1
+      },
+      {
+        "account": 298059,
+        "fills": 4,
+        "takerShare": 1,
+        "volumeUsd": 25399.78,
+        "realizedPnlUsd": 0,
+        "markets": 1
+      },
+      {
+        "account": 769277,
+        "fills": 1,
+        "takerShare": 1,
+        "volumeUsd": 25230.24,
+        "realizedPnlUsd": 0,
+        "markets": 1
+      },
+      {
+        "account": 770616,
+        "fills": 2,
+        "takerShare": 1,
+        "volumeUsd": 24640.93,
+        "realizedPnlUsd": 0,
+        "markets": 1
+      },
+      {
+        "account": 281474976656525,
+        "fills": 7,
+        "takerShare": 0,
+        "volumeUsd": 24111.7,
+        "realizedPnlUsd": 3.95,
+        "markets": 1
+      },
+      {
+        "account": 268998,
+        "fills": 21,
+        "takerShare": 0.05,
+        "volumeUsd": 23380.18,
+        "realizedPnlUsd": -5.11,
+        "markets": 5
+      },
+      {
+        "account": 281474976505833,
+        "fills": 6,
+        "takerShare": 0,
+        "volumeUsd": 20452.83,
+        "realizedPnlUsd": 0.13,
+        "markets": 4
+      },
+      {
+        "account": 281474976656674,
+        "fills": 14,
+        "takerShare": 0,
+        "volumeUsd": 19823.88,
+        "realizedPnlUsd": -4.08,
+        "markets": 1
+      }
+    ]
+  }
+}

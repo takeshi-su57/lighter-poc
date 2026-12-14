@@ -1,0 +1,17 @@
+[Unit]
+Description=Lighter public trade recorder (lighter-poc, daily NDJSON files)
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+WorkingDirectory=/home/work/Documents/luckyplans/lighter-poc
+ExecStart=/home/work/.nvm/versions/node/v26.13.1/bin/node /home/work/Documents/luckyplans/lighter-poc/scripts/record.mjs
+Restart=always
+RestartSec=5
+KillSignal=SIGTERM
+TimeoutStopSec=30
+
+[Install]
+WantedBy=default.target
